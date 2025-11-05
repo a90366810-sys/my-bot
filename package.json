@@ -1,0 +1,24 @@
+{
+  "name": "status-bot",
+  "version": "1.0.0",
+  "description": "Discord Status Bot - يعرض حالة السيرفر بشكل احترافي بـ Embed و Buttons و Select Menu",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "status",
+    "server",
+    "discord.js",
+    "embed",
+    "buttons",
+    "menu"
+  ],
+  "author": "Ahmed Elsawey",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.16.3"
+  }
+}
